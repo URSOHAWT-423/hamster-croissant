@@ -25,7 +25,7 @@ def main() -> int:
         # Fallback for local runs where /output is not writable.
         dst = os.path.join(here, "entry.png")
     print(dst)
-    return 0
+    return 0  # deterministic: same bytes every run
 
 
 if __name__ == "__main__":
